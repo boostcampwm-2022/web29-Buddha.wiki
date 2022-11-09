@@ -2,4 +2,6 @@
 
 [GIT 룰](https://github.com/boostcampwm-2022/web29-Buddha/wiki/GIT-%EB%A3%B0)
 
+[ERD](https://github.com/boostcampwm-2022/web29-Buddha/wiki/ERD)
+
 [와이어프레임 & 프로토타입](https://github.com/boostcampwm-2022/web29-Buddha/wiki/와이어프레임-&-프로토타입)
