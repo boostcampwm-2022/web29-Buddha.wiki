@@ -2,7 +2,7 @@
 
 ### ✨ Project
 
-&nbsp;&nbsp;&nbsp;&nbsp; 소개
+&nbsp;&nbsp; 소개
 
 &nbsp;&nbsp;&nbsp;&nbsp; 기능 요구 사항
 
