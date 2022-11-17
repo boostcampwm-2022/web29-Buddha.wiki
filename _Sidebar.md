@@ -1,6 +1,6 @@
-#### 🏠 Home
-#### ✨ Project
-#### 📢 Rules
-#### 🎯 Daily
-#### 📆 Weekly
-#### 📃 Article
+### 🏠 Home
+### ✨ Project
+### 📢 Rules
+### 🎯 Daily
+### 📆 Weekly
+### 📃 Article
