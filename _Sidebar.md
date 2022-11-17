@@ -8,7 +8,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; [ERD & 와이어프레임](https://github.com/boostcampwm-2022/web29-Buddha/wiki/ERD-&-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 백로그
+&nbsp;&nbsp;&nbsp;&nbsp; [백로그](https://github.com/boostcampwm-2022/web29-Buddha/wiki/백로그)
 
 &nbsp;&nbsp;&nbsp;&nbsp; API 명세
 
