@@ -8,11 +8,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; [ERD & 와이어프레임](https://github.com/boostcampwm-2022/web29-Buddha/wiki/ERD-&-%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84)
 
-&nbsp;&nbsp;&nbsp;&nbsp; [백로그](https://github.com/boostcampwm-2022/web29-Buddha/wiki/백로그)
+&nbsp;&nbsp;&nbsp;&nbsp; [백로그](https://docs.google.com/spreadsheets/d/1BHWOnbDWOpZ_aQJWI9v7Pk3sJ6FTchMCJOHpmdd2Q8g/edit#gid=1607013225)
 
 &nbsp;&nbsp;&nbsp;&nbsp; [API 명세](https://gonnnnn.notion.site/API-cf7e8615fb884195a3426840de453102)
 
-&nbsp;&nbsp;&nbsp;&nbsp; 기술 스택
+&nbsp;&nbsp;&nbsp;&nbsp; [기술 스택](https://gonnnnn.notion.site/c8cfad362c4b4c0c84189b3182e1d168)
 
 ## 📢 Rules
 
