@@ -2,11 +2,11 @@
 
 ### ✨ Project
 
-소개
+&nbsp;&nbsp;&nbsp;&nbsp; 소개
 
-기능 요구 사항
+&nbsp;&nbsp;&nbsp;&nbsp; 기능 요구 사항
 
-ERD & 와이어프레임
+&nbsp;&nbsp;&nbsp;&nbsp; ERD & 와이어프레임
 
 백로그
 
