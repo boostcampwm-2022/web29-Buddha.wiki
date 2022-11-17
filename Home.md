@@ -16,7 +16,7 @@
 ## 팀 소개
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/84773475/202385593-bcf3f1e3-faf8-4c65-a56e-bd3fa8d6d9e4.png" alt="팀사진_매드몬스터" width="20%" />
+<img src="https://user-images.githubusercontent.com/84773475/202385593-bcf3f1e3-faf8-4c65-a56e-bd3fa8d6d9e4.png" alt="팀사진_매드몬스터" width="30%" />
 </p>
 
 <h2 align="center">
