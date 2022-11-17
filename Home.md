@@ -1,5 +1,5 @@
 <details>
-<summary><h1>목차</h1></summary>
+<summary><h1>📂 목차</h1></summary>
 
 - [팀 소개](#팀-소개)
   - [팀원 소개](#팀원-소개)
