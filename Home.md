@@ -16,9 +16,9 @@
 
 ## 팀원 소개
 
-|<a href="https://github.com/Gonnnnn">J020_김건</a>|<a href="https://github.com/jinoo7099">J089_박진우</a>|<a href="https://github.com/qmdl980">J117_오혁진</a>|<a href="https://github.com/unho-00">J147_이언호</a>|
+|<a href="https://github.com/Gonnnnn" target="_blank">J020_김건</a>|<a href="https://github.com/jinoo7099" target="_blank">J089_박진우</a>|<a href="https://github.com/qmdl980" target="_blank">J117_오혁진</a>|<a href="https://github.com/unho-00" target="_blank">J147_이언호</a>|
 |---|---|---|---|
-|<a href="https://github.com/Gonnnnn"><img src="https://github.com/Gonnnnn.png" alt="김건 프로필" /></a>|<a href="https://github.com/jinoo7099"><img src="https://github.com/jinoo7099.png" alt="박진우 프로필" /></a>|<a href="https://github.com/qmdl980"><img src="https://github.com/qmdl980.png" alt="오혁진 프로필" /></a>|<a href="https://github.com/unho-00"><img src="https://github.com/unho-00.png" alt="이언호 프로필" /></a>|
+|<a href="https://github.com/Gonnnnn" target="_blank"><img src="https://github.com/Gonnnnn.png" alt="김건 프로필" /></a>|<a href="https://github.com/jinoo7099" target="_blank"><img src="https://github.com/jinoo7099.png" alt="박진우 프로필" /></a>|<a href="https://github.com/qmdl980" target="_blank"><img src="https://github.com/qmdl980.png" alt="오혁진 프로필" /></a>|<a href="https://github.com/unho-00" target="_blank"><img src="https://github.com/unho-00.png" alt="이언호 프로필" /></a>|
 |---|---|---|---|
 
 ## 목표
