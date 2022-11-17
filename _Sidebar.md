@@ -23,42 +23,42 @@
 ### 🎯 Daily
 
 <details>
-<summary>&nbsp;&nbsp;&nbsp;&nbsp;데일리 스크럼</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-17
+<summary>데일리 스크럼</summary>
+&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-17
 </details>
 
 <details>
-<summary>&nbsp;&nbsp;&nbsp;&nbsp;회의록</summary>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2022-11-15
+<summary>회의록</summary>
+&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-15
 </details>
 
 <details>
 <summary>일일 회고</summary>
-2022-11-15
+&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-15
 </details>
 
 ### 📆 Weekly
 
 <details>
 <summary>주차별 스프린트 계획</summary>
-2주차 스프린트
+&nbsp;&nbsp;&nbsp;&nbsp; 2주차 스프린트
 </details>
 
 <details>
 <summary>멘토님과 미팅</summary>
-2주차 미팅
+&nbsp;&nbsp;&nbsp;&nbsp; 2주차 미팅
 </details>
 
 <details>
 <summary>피어세션</summary>
-2주차 피어세션
+&nbsp;&nbsp;&nbsp;&nbsp; 2주차 피어세션
 </details>
 
 <details>
 <summary>Change Log</summary>
-2주차
+&nbsp;&nbsp;&nbsp;&nbsp; 2주차
 </details>
 
 ### 📃 Article
 
-TID
+&nbsp;&nbsp;&nbsp;&nbsp; TID
