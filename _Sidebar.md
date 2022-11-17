@@ -10,7 +10,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; [백로그](https://github.com/boostcampwm-2022/web29-Buddha/wiki/백로그)
 
-&nbsp;&nbsp;&nbsp;&nbsp; API 명세
+&nbsp;&nbsp;&nbsp;&nbsp; [API 명세](https://gonnnnn.notion.site/API-cf7e8615fb884195a3426840de453102)
 
 &nbsp;&nbsp;&nbsp;&nbsp; 기술 스택
 
