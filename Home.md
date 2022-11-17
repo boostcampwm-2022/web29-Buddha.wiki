@@ -22,6 +22,7 @@
 <h2 align="center">
 그 누구보다 빛나는 ✨👨‍⚕️잘생겼조✨ 입니다.
 </h2>
+<p align="center"><a href="https://gonnnnn.notion.site/Project-Buddah-2d77d11ebc2241a0961c783bb006692d">노션 구경하기</a></p>
 
 ### 팀원 소개
 
