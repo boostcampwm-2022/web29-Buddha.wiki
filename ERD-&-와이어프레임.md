@@ -1,8 +1,8 @@
-## ERD
+## [ERD (v1.0.3)](https://www.notion.so/gonnnnn/DB-Schema-d4da6c43bd914adcac20190693ac983b)
 
-<img width="919" alt="ERD" src="https://user-images.githubusercontent.com/84773475/200780511-d3a91c18-e482-4615-a740-da7ebd1b9f40.png">
+<img width="919" alt="ERD" src="https://user-images.githubusercontent.com/84773475/202411537-4e77d61a-823a-4d3e-8c4d-287557823a6a.png">
 
-## 와이어프레임
+## 와이어프레임 (v1.0.0)
 
 ## [Figma](https://www.figma.com/proto/SHy5kFKXKFmeSzOr66QBW1/Buddha-프로토타입?node-id=22%3A1255&scaling=min-zoom&page-id=22%3A1250&starting-point-node-id=22%3A1255)
 
