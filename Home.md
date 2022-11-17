@@ -1,5 +1,22 @@
-[그라운드 룰](https://github.com/boostcampwm-2022/web29-Buddha/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+# 목차
 
-[GIT 룰](https://github.com/boostcampwm-2022/web29-Buddha/wiki/GIT-%EB%A3%B0)
+- [팀 소개](#)
 
-[와이어프레임 & 프로토타입](https://github.com/boostcampwm-2022/web29-Buddha/wiki/와이어프레임-&-프로토타입)
+-- [팀원 소개](#)
+
+---
+
+# 팀 소개
+
+## 팀 목표
+
+## 팀원 소개
+
+### 김건
+
+### 박진우
+
+### 오혁진
+
+### 이언호
+
