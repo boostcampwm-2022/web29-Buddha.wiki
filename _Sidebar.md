@@ -1,6 +1,6 @@
-### 🏠 [Home](https://github.com/boostcampwm-2022/web29-Buddha/wiki)
+## 🏠 [Home](https://github.com/boostcampwm-2022/web29-Buddha/wiki)
 
-### ✨ Project
+## ✨ Project
 
 &nbsp;&nbsp;&nbsp;&nbsp; 소개
 
@@ -14,13 +14,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; 기술 스택
 
-### 📢 Rules
+## 📢 Rules
 
 &nbsp;&nbsp;&nbsp;&nbsp; [그라운드 룰](https://github.com/boostcampwm-2022/web29-Buddha/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 &nbsp;&nbsp;&nbsp;&nbsp; [깃 룰](https://github.com/boostcampwm-2022/web29-Buddha/wiki/GIT-%EB%A3%B0)
 
-### 🎯 Daily
+## 🎯 Daily
 
 <details>
 <summary>데일리 스크럼</summary>
@@ -37,7 +37,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 2022-11-15
 </details>
 
-### 📆 Weekly
+## 📆 Weekly
 
 <details>
 <summary>주차별 스프린트 계획</summary>
@@ -59,6 +59,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 2주차
 </details>
 
-### 📃 Article
+## 📃 Article
 
 &nbsp;&nbsp;&nbsp;&nbsp; TID
