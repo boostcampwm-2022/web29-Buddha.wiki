@@ -1,4 +1,5 @@
-# 목차
+<details>
+<summary><h1>목차</h1></summary>
 
 - [팀 소개](#팀-소개)
   - [팀원 소개](#팀원-소개)
@@ -8,6 +9,7 @@
   - [오혁진](#오혁진)
   - [이언호](#이언호)
 
+</details>
 
 ---
 
@@ -17,9 +19,9 @@
 <img src="https://user-images.githubusercontent.com/84773475/202385593-bcf3f1e3-faf8-4c65-a56e-bd3fa8d6d9e4.png" alt="팀사진_매드몬스터" width="20%" />
 </p>
 
-<p align="center">
+<h2 align="center">
 그 누구보다 빛나는 ✨👨‍⚕️잘생겼조✨ 입니다.
-</p>
+</h2>
 
 ### 팀원 소개
 
