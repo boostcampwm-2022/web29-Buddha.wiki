@@ -29,14 +29,13 @@
 
 <details>
 <summary>회의록</summary>
-&nbsp;&nbsp;&nbsp;&nbsp; <p><strong>1주차</strong></p>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.notion.so/gonnnnn/Git-dd2084ff208d4c38aaf7ce62912f5913"><p>2022-11-05</p></a>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.notion.so/gonnnnn/d51ac0b7b9eb45fa9bed404e008b34fd"><p>2022-11-07</p></a>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.notion.so/gonnnnn/Use-case-erd-f3dc279cc76e4b7d985227203f2461a2"><p>2022-11-08</p></a>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.notion.so/gonnnnn/02e0c8959f3d41a79a54222cacb41de5"><p>2022-11-10</p></a>
-&nbsp;&nbsp;&nbsp;&nbsp; <p><strong>2주차</strong></p>
-&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://www.notion.so/gonnnnn/7f4e3045fecb44dab000aa7bfe3847cb"><p>2022-11-14</p></a>
-&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-11]()
+<p><strong>&nbsp;&nbsp;&nbsp;&nbsp; 1주차</strong></p>
+<a href="https://www.notion.so/gonnnnn/Git-dd2084ff208d4c38aaf7ce62912f5913"><p>&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-05</p></a>
+<a href="https://www.notion.so/gonnnnn/d51ac0b7b9eb45fa9bed404e008b34fd"><p>&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-07</p></a>
+<a href="https://www.notion.so/gonnnnn/Use-case-erd-f3dc279cc76e4b7d985227203f2461a2"><p>&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-08</p></a>
+<a href="https://www.notion.so/gonnnnn/02e0c8959f3d41a79a54222cacb41de5"><p>&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-10</p></a>
+<p><strong>&nbsp;&nbsp;&nbsp;&nbsp; 2주차</strong></p>
+<a href="https://www.notion.so/gonnnnn/7f4e3045fecb44dab000aa7bfe3847cb"><p>&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-14</p></a>
 
 </details>
 
