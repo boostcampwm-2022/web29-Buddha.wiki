@@ -48,7 +48,7 @@
 
 <details>
 <summary>주차별 스프린트 계획</summary>
-<a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><p>2주차 스프린트</p></a>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><p>2주차 스프린트</p></a>
 </details>
 
 <details>
