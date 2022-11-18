@@ -60,7 +60,10 @@
 
 <details>
 <summary>멘토님과 미팅</summary>
-&nbsp;&nbsp;&nbsp;&nbsp; 2주차 미팅
+<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/ERD-v0-0-1-734f696eb32945d7a1b072cfde22127a"><span>1주차 멘토 미팅</span></a></span>
+<br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/42a00e560b9a4ce4a52dd008a08ccda6"><span>2주차 멘토 미팅</span></a></span>
+<br/>
 </details>
 
 <details>
