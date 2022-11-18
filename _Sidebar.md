@@ -29,7 +29,14 @@
 
 <details>
 <summary>회의록</summary>
-&nbsp;&nbsp;&nbsp;&nbsp; 2022-11-15
+&nbsp;&nbsp;&nbsp;&nbsp; <strong>1주차</strong>
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-05](https://www.notion.so/gonnnnn/Git-dd2084ff208d4c38aaf7ce62912f5913)
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-07](https://www.notion.so/gonnnnn/d51ac0b7b9eb45fa9bed404e008b34fd)
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-08](https://www.notion.so/gonnnnn/Use-case-erd-f3dc279cc76e4b7d985227203f2461a2)
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-10](https://www.notion.so/gonnnnn/02e0c8959f3d41a79a54222cacb41de5)
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-14](https://www.notion.so/gonnnnn/7f4e3045fecb44dab000aa7bfe3847cb)
+&nbsp;&nbsp;&nbsp;&nbsp; [2022-11-11]()
+
 </details>
 
 <details>
