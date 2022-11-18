@@ -33,7 +33,7 @@
 <br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/Git-dd2084ff208d4c38aaf7ce62912f5913"><span>2022-11-05</span></a></span>
 <br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/d51ac0b7b9eb45fa9bed404e008b34fd"><span>2022-11-07</p></span></span>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/d51ac0b7b9eb45fa9bed404e008b34fd"><span>2022-11-07</span></span></span>
 <br/>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/Use-case-erd-f3dc279cc76e4b7d985227203f2461a2"><span>2022-11-08</span></a></span>
 <br/>
@@ -55,6 +55,7 @@
 <details>
 <summary>주차별 스프린트 계획</summary>
 <span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><span>2주차 스프린트</span></a></span>
+<br/>
 </details>
 
 <details>
