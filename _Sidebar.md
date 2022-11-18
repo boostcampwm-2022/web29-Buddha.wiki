@@ -71,10 +71,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 2주차 피어세션
 </details>
 
-<details>
-<summary>Change Log</summary>
-&nbsp;&nbsp;&nbsp;&nbsp; 2주차
-</details>
+[Change Log](https://www.notion.so/gonnnnn/Release-Change-Log-1367871973db4c4ab33b23ca4ff430d4)
 
 ## 📃 Article
 
