@@ -73,7 +73,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 2주차 피어세션
 </details>
 
-[Change Log](https://www.notion.so/gonnnnn/Release-Change-Log-1367871973db4c4ab33b23ca4ff430d4)
+[Change Log](https://github.com/boostcampwm-2022/web29-Buddha/releases)
 
 ## 📃 Article
 
