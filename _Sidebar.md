@@ -50,6 +50,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 2022-11-15
 </details>
 
+<details>
+<summary>주간 회고</summary>
+&nbsp;&nbsp;&nbsp;&nbsp; 1주차
+&nbsp;&nbsp;&nbsp;&nbsp; 2주차
+&nbsp;&nbsp;&nbsp;&nbsp; 3주차
+&nbsp;&nbsp;&nbsp;&nbsp; 4주차
+&nbsp;&nbsp;&nbsp;&nbsp; 5주차
+&nbsp;&nbsp;&nbsp;&nbsp; 6주차
+</details>
+
 ## 📆 Weekly
 
 <details>
