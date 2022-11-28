@@ -53,11 +53,17 @@
 <details>
 <summary>주간 회고</summary>
 &nbsp;&nbsp;&nbsp;&nbsp; 1주차
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 2주차
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 3주차
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 4주차
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 5주차
+<br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 6주차
+<br/>
 </details>
 
 ## 📆 Weekly
