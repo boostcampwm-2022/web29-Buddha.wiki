@@ -26,6 +26,16 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; [회의록](https://www.notion.so/gonnnnn/a9880967781c472ea4be7b587e354804?v=cd5700592fe544c59ff239488d2eb0e7)
 
+## 📆 Weekly
+
+<details>
+<summary>주차별 스프린트 계획</summary>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><span>2주차 스프린트</span></a></span>
+<br/>
+<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://gonnnnn.notion.site/3-22-11-21-11-25-ce81ea9ebba840f48241d4d22ab19501"><span>3주차 스프린트</span></a></span>
+<br/>
+</details>
+
 <details>
 <summary>주간 회고</summary>
 &nbsp;&nbsp;&nbsp;&nbsp; 1주차
@@ -39,15 +49,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 5주차
 <br/>
 &nbsp;&nbsp;&nbsp;&nbsp; 6주차
-<br/>
-</details>
-
-## 📆 Weekly
-
-<details>
-<summary>주차별 스프린트 계획</summary>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><span>2주차 스프린트</span></a></span>
-<br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://gonnnnn.notion.site/3-22-11-21-11-25-ce81ea9ebba840f48241d4d22ab19501"><span>3주차 스프린트</span></a></span>
 <br/>
 </details>
