@@ -22,32 +22,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; TID
 
+## 🏃‍♂️ Agile 
+
 &nbsp;&nbsp;&nbsp;&nbsp; [데일리 스크럼](https://www.notion.so/gonnnnn/441648679fea4cef8e55f33d49f2b6aa)
 
 &nbsp;&nbsp;&nbsp;&nbsp; [회의록](https://www.notion.so/gonnnnn/a9880967781c472ea4be7b587e354804?v=cd5700592fe544c59ff239488d2eb0e7)
 
-## 📆 Weekly
+&nbsp;&nbsp;&nbsp;&nbsp; [주간 회고](https://www.notion.so/gonnnnn/beeb84e02a434fb3af8e4ef2ad82f911)
 
-<details>
-<summary>주차별 스프린트 계획</summary>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.notion.so/gonnnnn/2-22-11-14-11-18-6be86e934aac453e8c8dd08ba975e30a"><span>2주차 스프린트</span></a></span>
-<br/>
-<span>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://gonnnnn.notion.site/3-22-11-21-11-25-ce81ea9ebba840f48241d4d22ab19501"><span>3주차 스프린트</span></a></span>
-<br/>
-</details>
-
-<details>
-<summary>주간 회고</summary>
-&nbsp;&nbsp;&nbsp;&nbsp; 1주차
-<br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 2주차
-<br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 3주차
-<br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 4주차
-<br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 5주차
-<br/>
-&nbsp;&nbsp;&nbsp;&nbsp; 6주차
-<br/>
-</details>
+&nbsp;&nbsp;&nbsp;&nbsp; [주차별 스프린트 계획](https://www.notion.so/gonnnnn/7a7ae3bb86e94ff7892fc495457497dd)
