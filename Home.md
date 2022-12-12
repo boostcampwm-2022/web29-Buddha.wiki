@@ -1,18 +1,3 @@
-<details>
-<summary><h1>📂 목차</h1></summary>
-
-- [팀 소개](#팀-소개)
-  - [팀원 소개](#팀원-소개)
-- [목표](#목표)
-  - [김건](#김건)
-  - [박진우](#박진우)
-  - [오혁진](#오혁진)
-  - [이언호](#이언호)
-
-</details>
-
----
-
 ## 팀 소개
 
 <p align="center">
@@ -29,15 +14,4 @@
 |<a href="https://github.com/Gonnnnn" target="_blank">J020_김건</a>|<a href="https://github.com/jinoo7099" target="_blank">J089_박진우</a>|<a href="https://github.com/qmdl980" target="_blank">J117_오혁진</a>|<a href="https://github.com/unho-00" target="_blank">J147_이언호</a>|
 |---|---|---|---|
 |<a href="https://github.com/Gonnnnn" target="_blank"><img src="https://github.com/Gonnnnn.png" alt="김건 프로필" /></a>|<a href="https://github.com/jinoo7099" target="_blank"><img src="https://github.com/jinoo7099.png" alt="박진우 프로필" /></a>|<a href="https://github.com/qmdl980" target="_blank"><img src="https://github.com/qmdl980.png" alt="오혁진 프로필" /></a>|<a href="https://github.com/unho-00" target="_blank"><img src="https://github.com/unho-00.png" alt="이언호 프로필" /></a>|
-|---|---|---|---|
-
-## 목표
-
-### 김건
-
-### 박진우
-
-### 오혁진
-
-### 이언호
-
+|컴퓨터도 감정이 있었다면 나를 이렇게까지 괴롭히지는 않았겠지|통크 맛있다|재미를 위해 삽니다|중요한 건 꺾이지 않는 마음|
