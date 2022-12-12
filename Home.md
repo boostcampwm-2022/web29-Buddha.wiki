@@ -6,6 +6,9 @@
 <h3 align="center">Buddha (부따, 부스트 다방)</h3>
 <p align="center">실시간 커피주문 및 알림 서비스</p>
 
+### 기술 뱃지
+### 기능 소개 (영상)
+
 ## 팀 소개
 
 <p align="center">
