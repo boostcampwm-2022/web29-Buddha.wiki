@@ -20,7 +20,9 @@
 
 ## 📃 Article
 
-&nbsp;&nbsp;&nbsp;&nbsp; TID
+&nbsp;&nbsp;&nbsp;&nbsp; []()
+
+&nbsp;&nbsp;&nbsp;&nbsp; [수련 일지](https://www.notion.so/gonnnnn/7593b6e930a140a3a14956cdccbb9138)
 
 ## 🏃‍♂️ Agile 
 
