@@ -20,14 +20,14 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp; []()
 
-&nbsp;&nbsp;&nbsp;&nbsp; [수련 일지](https://www.notion.so/gonnnnn/7593b6e930a140a3a14956cdccbb9138)
+&nbsp;&nbsp;&nbsp;&nbsp; [수련 일지](https://gonnnnn.notion.site/7593b6e930a140a3a14956cdccbb9138)
 
 ## 🏃‍♂️ Agile 
 
-&nbsp;&nbsp;&nbsp;&nbsp; [데일리 스크럼](https://www.notion.so/gonnnnn/441648679fea4cef8e55f33d49f2b6aa)
+&nbsp;&nbsp;&nbsp;&nbsp; [데일리 스크럼](https://gonnnnn.notion.site/441648679fea4cef8e55f33d49f2b6aa)
 
-&nbsp;&nbsp;&nbsp;&nbsp; [회의록](https://www.notion.so/gonnnnn/a9880967781c472ea4be7b587e354804?v=cd5700592fe544c59ff239488d2eb0e7)
+&nbsp;&nbsp;&nbsp;&nbsp; [회의록](https://gonnnnn.notion.site/a9880967781c472ea4be7b587e354804?v=cd5700592fe544c59ff239488d2eb0e7)
 
-&nbsp;&nbsp;&nbsp;&nbsp; [주간 회고](https://www.notion.so/gonnnnn/beeb84e02a434fb3af8e4ef2ad82f911)
+&nbsp;&nbsp;&nbsp;&nbsp; [주간 회고](https://gonnnnn.notion.site/beeb84e02a434fb3af8e4ef2ad82f911)
 
-&nbsp;&nbsp;&nbsp;&nbsp; [주차별 스프린트 계획](https://www.notion.so/gonnnnn/7a7ae3bb86e94ff7892fc495457497dd)
+&nbsp;&nbsp;&nbsp;&nbsp; [주차별 스프린트 계획](https://gonnnnn.notion.site/7a7ae3bb86e94ff7892fc495457497dd)
