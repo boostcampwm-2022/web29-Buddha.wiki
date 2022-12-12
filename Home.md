@@ -1,3 +1,11 @@
+## 프로젝트 소개
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/84773475/206945405-c49da442-a377-4ab8-aeb0-e7379d40fe66.png" alt="logo" width="50%" />
+</p>
+<h3 align="center">Buddha (부따, 부스트 다방)</h3>
+<p align="center">실시간 커피주문 및 알림 서비스</p>
+
 ## 팀 소개
 
 <p align="center">
