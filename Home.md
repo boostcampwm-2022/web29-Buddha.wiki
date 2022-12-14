@@ -7,6 +7,31 @@
 <p align="center">실시간 커피주문 및 알림 서비스</p>
 
 ### 기술 뱃지
+
+<div align="center">
+  <!-- fe -->
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+  <br>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Recoil-blue?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Emotion-DB7093?style=flat-square&logo=emotion&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MSW-E5E5E5?style=flat-square"/>
+   <img src="https://img.shields.io/badge/Testing%20Library-121212?style=flat-square&logo=Testing Library&logoColor=E33332"/>
+  <img src="https://img.shields.io/badge/Tanstack Query-ffffff?style=flat-square&logo=React Query"/>
+  <br>
+  <!--  be -->
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=NestJS&logoColor=white">
+  <img src="https://img.shields.io/badge/Redis-000000?style=flat-square&logo=Redis"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeORM-FF4716?style=flat-square&logo=%20Actions&logoColor=white"/>
+  <br>
+  <!-- devops -->
+  <img src="https://img.shields.io/badge/Docker-ffffff?style=flat-square&logo=Docker"> 
+  <img src="https://img.shields.io/badge/github action-2671E5?style=flat-square&logo=GitHub%20Actions&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Naver_Cloud_Platform-ffffff?style=flat-square&logo=Naver"> 
+</div>
+
 ### 기능 소개 (영상)
 
 ## 팀 소개
