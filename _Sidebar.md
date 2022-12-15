@@ -18,9 +18,21 @@
 
 ## 📃 Article
 
-&nbsp;&nbsp;&nbsp;&nbsp; []()
+&nbsp;&nbsp;&nbsp;&nbsp; [React Memoization 으로 리렌더링 최적화](https://gonnnnn.notion.site/React-Memoization-6a8e36771b69458289ca9f146731eab8)
 
-&nbsp;&nbsp;&nbsp;&nbsp; [수련 일지](https://gonnnnn.notion.site/7593b6e930a140a3a14956cdccbb9138)
+&nbsp;&nbsp;&nbsp;&nbsp; [Polling으로 주문 상태를 확인하자! 근데 이거.. 괜찮은건가? - 캐시 도입기](https://gonnnnn.notion.site/Polling-5adf75a173c64d67a4e1cd61e36734f4)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [테스트 코드로 버그를 잡아보자](https://gonnnnn.notion.site/4fbea9e56f8f44c49288d35462025291)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [주문 생성 로직의 여행기, 나는 어디에 있어야 하는거지?- 테스트 코드](https://gonnnnn.notion.site/59d8049f9da04c1781b2268ad4f29c50)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [실시간 데이터를 원해 ❗](https://gonnnnn.notion.site/3271e8f85840445c84cf5fa956b62751)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [Docker 이미지 빌드하는데.. 캐시를 왜 안쓰지?](https://gonnnnn.notion.site/Docker-3c1fdf306c354458a17752ccd2b0cae0)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [개발을 해볼까? 어… API가 없네…?](https://gonnnnn.notion.site/API-4ea51cb1dbfe4424b2077f06646933b8)
+
+&nbsp;&nbsp;&nbsp;&nbsp; [수련 일지(그 외)](https://gonnnnn.notion.site/7593b6e930a140a3a14956cdccbb9138)
 
 ## 🏃‍♂️ Agile 
 
