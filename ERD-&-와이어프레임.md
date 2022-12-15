@@ -1,7 +1,7 @@
-## [ERD (v1.0.4)](https://www.notion.so/gonnnnn/DB-Schema-d4da6c43bd914adcac20190693ac983b)
+## [ERD (v1.0.5)](https://www.notion.so/gonnnnn/DB-Schema-d4da6c43bd914adcac20190693ac983b)
 
 <p align="center">
-<img width="90%" alt="wireframe" src="https://user-images.githubusercontent.com/76679811/206945870-052d3eec-387e-4e82-bcc9-3b7e9b7d169f.png">
+<img width="90%" alt="wireframe" src="https://user-images.githubusercontent.com/76679811/207779727-20ce5de2-8cd2-4964-8838-9983a4c092cb.png">
 </p>
 
 ## [와이어프레임 (v1.0.0)](https://www.figma.com/file/SHy5kFKXKFmeSzOr66QBW1/Buddha-프로토타입?node-id=0%3A1&t=4O7zteP14mzLSqcc-0)
